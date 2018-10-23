@@ -2,7 +2,7 @@ id ->
 
 nombre -> string
 
-horario -> tring
+horario -> string
 
 ubicación -> string
 
