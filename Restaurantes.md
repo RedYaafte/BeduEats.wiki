@@ -6,6 +6,6 @@ horario -> string
 
 ubicación -> string
 
-categoría -> string
+category -> string
 
-menu -> string
+products -> string
